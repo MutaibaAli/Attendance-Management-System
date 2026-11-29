@@ -7,7 +7,7 @@ Open **SQL Server Management Studio (SSMS)**, connect to `DESKTOP-EPEPJEH\SQLEXP
 
 ### 2. Install Node.js dependencies
 ```bash
-cd edutrack-backend
+cd edutrack\backend
 copy .env.example .env
 npm install
 ```
@@ -27,7 +27,7 @@ API runs at: http://localhost:3001
 
 ### 5. Start the frontend (in a separate terminal)
 ```bash
-cd ../edutrack
+cd edutrack
 npm install
 npm run dev
 ```
