@@ -1,0 +1,18 @@
+# EduTrack Student Attendance System
+
+EduTrack is a student attendance app with a React/Vite frontend and an Express/SQL Server backend.
+
+## Requirements
+
+- Node.js 18 or newer
+- SQL Server Express and Microsoft ODBC Driver 18 for SQL Server
+
+## Run locally
+
+1. Run `edutrack-backend/setup.sql` against your SQL Server instance.
+2. In `edutrack-backend`, copy `.env.example` to `.env` and set a unique `JWT_SECRET`. Then run `npm install` and `npm run seed`.
+3. Start the API with `npm start`.
+4. In a separate terminal, go to `edutrack`, run `npm install`, then `npm run dev`.
+5. Open http://localhost:5173.
+
+See [frontend setup](./edutrack/README.md) and [backend setup](./edutrack-backend/START.md) for details.
